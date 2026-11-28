@@ -6862,5 +6862,15 @@
     "Camion5": "AF516RO - IVECO Tractor doble - CF96",
     "Camion6": "AH881KI - IVECO Tractor doble - CF139",
     "Modified": "2026-11-28T00:41:40.667Z"
+  },
+  {
+    "Equipo": "PAE 002",
+    "Turno": "T 2",
+    "PozoOrigen": "PE-943(d)",
+    "PozoDestino": "PE-988(d)",
+    "Estado": "Orden1_Completa",
+    "HoraRequerida": "2026-11-28T08:00",
+    "Id": 123,
+    "Created": "2026-11-28T20:16:39.589Z"
   }
 ]
