@@ -6724,7 +6724,7 @@
     "Turno": "T 2",
     "PozoOrigen": "PLF-1018",
     "PozoDestino": "PLF-1028",
-    "Estado": "Orden4_Completa",
+    "Estado": "Completo",
     "HoraRequerida": "2026-11-25T20:00",
     "Id": 119,
     "Created": "2026-11-25T21:37:39.961Z",
@@ -6749,7 +6749,7 @@
     "Camion2": "AF516RO - IVECO Tractor doble - CF96",
     "Camion3": "AH541EW - SCANIA Tractor doble - CF119",
     "Camion4": "AH881KI - IVECO Tractor doble - CF139",
-    "Modified": "2026-12-01T14:23:36.094Z",
+    "Modified": "2026-12-01T14:26:45.056Z",
     "FechaHoraArribo": "2026-11-25T20:00",
     "AsistSupervisor1": true,
     "AsistGuinchero1": true,
@@ -6769,7 +6769,10 @@
     "AsistCamion1": true,
     "AsistCamion2": true,
     "AsistCamion3": true,
-    "AsistCamion4": true
+    "AsistCamion4": true,
+    "ComentarioNPT": "3,75hs problemas guinche neumatico\n2,5hs repara guinche neumatico",
+    "FinDTM": true,
+    "FechaHoraRetiroFlota": "2026-12-25T23:00"
   },
   {
     "Equipo": "PAE 007",
