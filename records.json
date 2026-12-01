@@ -6647,7 +6647,7 @@
     "Turno": "T 1",
     "PozoOrigen": "PLF-1018",
     "PozoDestino": "PLF-1028",
-    "Estado": "Orden4_Completa",
+    "Estado": "Completo",
     "HoraRequerida": "2026-11-25T04:00",
     "Id": 118,
     "Created": "2026-11-24T22:43:09.363Z",
@@ -6679,7 +6679,7 @@
     "Camion4": "AH541EW - SCANIA Tractor doble - CF119",
     "Camion5": "AH881KJ - IVECO Tractor doble - CF140",
     "Camion6": "AF868YL - IVECO Tractor doble - CF105",
-    "Modified": "2026-11-25T21:38:54.086Z",
+    "Modified": "2026-12-01T13:35:54.900Z",
     "FechaHoraArribo": "2026-11-25T08:00",
     "KmHojaRuta": 2,
     "ActaEntregaLocacion": true,
@@ -6715,7 +6715,9 @@
     "FechaHoraCarritoBOP": "2026-11-25T11:32",
     "FechaHoraBajadaMastil": "2026-11-25T13:30",
     "FechaHoraFinVactor": "2026-11-25T16:38",
-    "FechaHoraPlugDown": "2026-11-25T04:00"
+    "FechaHoraPlugDown": "2026-11-25T04:00",
+    "ComentarioNPT": "1hs cambio patras de trailer je\n3hs montaje de mat",
+    "FinDTM": false
   },
   {
     "Equipo": "PAE 006",
