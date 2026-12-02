@@ -7366,9 +7366,26 @@
     "Turno": "T 2",
     "PozoOrigen": "PLF-1033",
     "PozoDestino": "PLF-1003",
-    "Estado": "Orden1_Completa",
+    "Estado": "Orden2_Completa",
     "HoraRequerida": "2026-12-01T20:00",
     "Id": 130,
-    "Created": "2026-12-02T13:02:39.678Z"
+    "Created": "2026-12-02T13:02:39.678Z",
+    "HoraPlanArribo": "2026-12-01T20:00",
+    "ComentarioCopesa": "Falta cargar en el sistema int-CF-178",
+    "Supervisor1": "QUINTANA JORGE MARTIN - SUPERVISOR",
+    "Guinchero1": "ALVAREZ MIGUEL ANGEL",
+    "Guinchero2": "FRANCO DANIEL GUSTAVO",
+    "ChoferCargadora1": "LOPEZ LEANDRO EMANUEL",
+    "Chofer1": "CABEZAS VICTOR OSCAR - CARRETON",
+    "Chofer2": "LUZ CLARA JUAN - SEMI",
+    "Chofer3": "FLORES ARIEL GUSTAVO - CARRETON",
+    "Ayudante1": "ESTEVEZ MATIAS EZEQUIEL",
+    "Ayudante2": "QUEDIMAN DIEGO SEBASTIAN",
+    "Guinche1": "GPET-F148 - KENWORTH - CF148",
+    "Guinche2": "GPET-F149 - KENWORTH - CF149",
+    "Cargadora1": "XUG0700KHPCB08121 - XCMG Cargadora - CV61",
+    "Camion1": "AG807DH - VOLKSWAGEN Tractor doble - CF113",
+    "Camion2": "AH541EW - SCANIA Tractor doble - CF119",
+    "Modified": "2026-12-02T13:13:05.145Z"
   }
 ]
