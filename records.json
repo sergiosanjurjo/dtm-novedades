@@ -7671,5 +7671,15 @@
     "Camion3": "AH881KI - IVECO Tractor doble - CF139",
     "Camion4": "AG218BZ - IVECO Tractor simple - CF108",
     "Modified": "2026-12-06T01:07:54.254Z"
+  },
+  {
+    "Equipo": "PAE 002",
+    "Turno": "T 3",
+    "PozoOrigen": "PE-988(d)",
+    "PozoDestino": "PE-1220",
+    "Estado": "Orden1_Completa",
+    "HoraRequerida": "2026-12-06T00:00",
+    "Id": 138,
+    "Created": "2026-12-06T12:36:49.350Z"
   }
 ]
