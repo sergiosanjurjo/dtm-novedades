@@ -7538,7 +7538,7 @@
     "Turno": "T 1",
     "PozoOrigen": "PLF-1033",
     "PozoDestino": "PLF-1027",
-    "Estado": "Orden3_Completa",
+    "Estado": "Orden4_Completa",
     "HoraRequerida": "2026-12-05T03:00",
     "Id": 133,
     "Created": "2026-12-04T16:46:38.018Z",
@@ -7559,7 +7559,7 @@
     "Grua1": "LXGCPA509RA009359 - XCMG - CI13",
     "Camion1": "AF516RO - IVECO Tractor doble - CF96",
     "Camion2": "AF868YL - IVECO Tractor doble - CF105",
-    "Modified": "2026-12-05T12:22:08.926Z",
+    "Modified": "2026-12-06T19:13:35.946Z",
     "FechaHoraArribo": "2026-12-05T08:00",
     "KmHojaRuta": 1.7,
     "ActaEntregaLocacion": false,
@@ -7578,7 +7578,13 @@
     "AsistCargadora1": false,
     "AsistGrua1": false,
     "AsistCamion1": false,
-    "AsistCamion2": false
+    "AsistCamion2": false,
+    "FechaHoraEvacuacion": "2026-12-06T05:10",
+    "Reprogramacion": "1",
+    "FechaHoraCarritoBOP": "2026-12-05T11:10",
+    "FechaHoraBajadaMastil": "2026-12-05T13:11",
+    "FechaHoraFinVactor": "2026-12-06T11:12",
+    "FechaHoraPlugDown": "2026-12-05T05:13"
   },
   {
     "Equipo": "PAE 002",
