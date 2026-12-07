@@ -7793,5 +7793,15 @@
     "Camion3": "AH541EV - SCANIA Tractor doble - CF118",
     "Camion4": "AH881KJ - IVECO Tractor doble - CF140",
     "Modified": "2026-12-07T12:17:37.170Z"
+  },
+  {
+    "Equipo": "PAE 006",
+    "Turno": "T 1",
+    "PozoOrigen": "PLF-998",
+    "PozoDestino": "PLF-1026",
+    "Estado": "Orden1_Completa",
+    "HoraRequerida": "2026-12-08T08:00",
+    "Id": 140,
+    "Created": "2026-12-07T23:50:21.254Z"
   }
 ]
