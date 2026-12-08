@@ -7902,7 +7902,7 @@
     "Turno": "T 1",
     "PozoOrigen": "PZ-1734",
     "PozoDestino": "PZ-1739",
-    "Estado": "Orden3_Completa",
+    "Estado": "Orden4_Completa",
     "HoraRequerida": "2026-12-06T16:00",
     "Id": 139,
     "Created": "2026-12-06T12:41:33.303Z",
@@ -7928,7 +7928,7 @@
     "Camion2": "AG807DH - VOLKSWAGEN Tractor doble - CF113",
     "Camion3": "AH541EV - SCANIA Tractor doble - CF118",
     "Camion4": "AH881KJ - IVECO Tractor doble - CF140",
-    "Modified": "2026-12-08T00:27:29.367Z",
+    "Modified": "2026-12-08T01:16:00.402Z",
     "FechaHoraArribo": "2026-12-06T16:00",
     "KmHojaRuta": 8.2,
     "ActaEntregaLocacion": true,
@@ -7952,7 +7952,12 @@
     "AsistCamion1": true,
     "AsistCamion2": true,
     "AsistCamion3": true,
-    "AsistCamion4": true
+    "AsistCamion4": true,
+    "FechaHoraEvacuacion": "2026-12-06T22:00",
+    "FechaHoraCarritoBOP": "2026-12-06T16:00",
+    "FechaHoraBajadaMastil": "2026-12-07T01:00",
+    "FechaHoraFinVactor": "2026-12-07T04:00",
+    "FechaHoraPlugDown": "2026-12-06T00:00"
   },
   {
     "Equipo": "PAE 006",
