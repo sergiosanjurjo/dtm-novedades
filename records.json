@@ -7565,7 +7565,7 @@
     "Turno": "T 1",
     "PozoOrigen": "PLF-1019",
     "PozoDestino": "PLF-998",
-    "Estado": "Orden4_Completa",
+    "Estado": "Completo",
     "HoraRequerida": "2026-12-05T00:00",
     "Id": 132,
     "Created": "2026-12-04T11:56:37.114Z",
@@ -7586,7 +7586,7 @@
     "Camion1": "AG982RQ - IVECO Tractor c/malacate - CF115",
     "Camion2": "AH881KI - IVECO Tractor doble - CF139",
     "Camion3": "AH610EQ - SCANIA Tractor doble - CF120",
-    "Modified": "2026-12-05T12:23:27.485Z",
+    "Modified": "2026-12-08T01:49:09.127Z",
     "FechaHoraArribo": "2026-12-04T20:00",
     "KmHojaRuta": 4.7,
     "ActaEntregaLocacion": true,
@@ -7609,7 +7609,9 @@
     "Reprogramacion": "2",
     "FechaHoraCarritoBOP": "2026-12-05T03:22",
     "FechaHoraBajadaMastil": "2026-12-05T03:22",
-    "FechaHoraPlugDown": "2026-12-04T20:00"
+    "FechaHoraPlugDown": "2026-12-04T20:00",
+    "ComentarioNPT": "3 hr espera vactor para limpiar circuito",
+    "FinDTM": false
   },
   {
     "Equipo": "PAE 007",
