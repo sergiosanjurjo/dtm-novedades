@@ -7669,7 +7669,7 @@
     "Turno": "T 2",
     "PozoOrigen": "PE-988(d)",
     "PozoDestino": "PE-1022",
-    "Estado": "Orden4_Completa",
+    "Estado": "Completo",
     "HoraRequerida": "2026-12-05T12:00",
     "Id": 134,
     "Created": "2026-12-06T00:48:24.066Z",
@@ -7693,7 +7693,7 @@
     "Camion2": "AG807DH - VOLKSWAGEN Tractor doble - CF113",
     "Camion3": "AH541EV - SCANIA Tractor doble - CF118",
     "Camion4": "AH881KJ - IVECO Tractor doble - CF140",
-    "Modified": "2026-12-08T01:08:00.774Z",
+    "Modified": "2026-12-08T01:46:41.547Z",
     "FechaHoraArribo": "2026-12-05T00:00",
     "AsistSupervisor1": true,
     "AsistGuinchero1": true,
@@ -7712,7 +7712,9 @@
     "AsistCamion1": true,
     "AsistCamion2": true,
     "AsistCamion3": true,
-    "AsistCamion4": true
+    "AsistCamion4": true,
+    "ComentarioNPT": "2 hr reparan bomba hidráulica de frenos de cuadro",
+    "FinDTM": false
   },
   {
     "Equipo": "PAE 006",
