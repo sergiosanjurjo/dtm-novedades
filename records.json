@@ -7776,7 +7776,7 @@
     "Turno": "T 2",
     "PozoOrigen": "PLF-1033",
     "PozoDestino": "PLF-1027",
-    "Estado": "Orden4_Completa",
+    "Estado": "Completo",
     "HoraRequerida": "2026-12-05T20:00",
     "Id": 136,
     "Created": "2026-12-06T00:49:47.364Z",
@@ -7794,7 +7794,7 @@
     "Cargadora1": "XUG0700KHPCB08121 - XCMG Cargadora - CV61",
     "Grua1": "LXGCPA509RA009359 - XCMG - CI13",
     "Camion1": "AF516RO - IVECO Tractor doble - CF96",
-    "Modified": "2026-12-08T01:16:12.725Z",
+    "Modified": "2026-12-08T01:56:31.280Z",
     "FechaHoraArribo": "2026-12-05T21:09",
     "AsistSupervisor1": true,
     "AsistGuinchero1": true,
@@ -7807,7 +7807,9 @@
     "AsistGuinche1": true,
     "AsistCargadora1": true,
     "AsistGrua1": true,
-    "AsistCamion1": true
+    "AsistCamion1": true,
+    "ComentarioNPT": "5,50 hr esperan vactor para limpiar circuito",
+    "FinDTM": false
   },
   {
     "Equipo": "PAE 006",
