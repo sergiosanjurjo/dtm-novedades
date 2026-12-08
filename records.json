@@ -8027,14 +8027,14 @@
     "Turno": "T 2",
     "PozoOrigen": "PZ-1734",
     "PozoDestino": "PZ-1739",
-    "Estado": "Orden4_Completa",
+    "Estado": "Completo",
     "HoraRequerida": "2026-12-07T04:00",
     "Id": 141,
     "Created": "2026-12-08T02:02:24.473Z",
     "ActaEntregaLocacion": false,
     "HojaRutaAprobada": false,
     "FinDTM": false,
-    "Modified": "2026-12-08T02:13:48.914Z",
+    "Modified": "2026-12-08T02:14:46.666Z",
     "HoraPlanArribo": "2026-12-07T07:00",
     "ComentarioCopesa": "Agregado interno CF-171",
     "Supervisor1": "AYBAR GUILLERMO MISAEL DEL VALLE - SUPERVISOR",
@@ -8101,6 +8101,7 @@
     "AsistCamion5": true,
     "AsistCamion6": true,
     "AsistCamion7": true,
-    "AsistCamion8": true
+    "AsistCamion8": true,
+    "ComentarioNPT": ""
   }
 ]
