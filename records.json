@@ -8146,7 +8146,7 @@
     "Turno": "T 2",
     "PozoOrigen": "PLF-998",
     "PozoDestino": "PLF-1026",
-    "Estado": "Orden4_Completa",
+    "Estado": "Completo",
     "HoraRequerida": "2026-12-08T19:00",
     "Id": 142,
     "Created": "2026-12-09T04:13:13.949Z",
@@ -8177,7 +8177,7 @@
     "Camion4": "AH881KJ - IVECO Tractor doble - CF140",
     "Camion5": "AG982RQ - IVECO Tractor c/malacate - CF115",
     "Camion6": "AH610EQ - SCANIA Tractor doble - CF120",
-    "Modified": "2026-12-09T12:05:25.491Z",
+    "Modified": "2026-12-09T12:05:54.210Z",
     "FechaHoraArribo": "2026-12-08T19:04",
     "AsistSupervisor1": true,
     "AsistSupervisor2": true,
@@ -8203,6 +8203,9 @@
     "AsistCamion3": true,
     "AsistCamion4": true,
     "AsistCamion5": true,
-    "AsistCamion6": true
+    "AsistCamion6": true,
+    "ComentarioNPT": "",
+    "FinDTM": true,
+    "FechaHoraRetiroFlota": "2026-12-09T03:30"
   }
 ]
