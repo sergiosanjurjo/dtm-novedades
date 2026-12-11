@@ -8262,10 +8262,10 @@
     "PozoOrigen": "PZ-1739",
     "PozoDestino": "PZ-1733",
     "Estado": "Orden2_Completa",
-    "HoraRequerida": "2026-12-12T00:00",
+    "HoraRequerida": "2026-12-12T06:00",
     "Id": 144,
     "Created": "2026-12-11T14:54:52.180Z",
-    "HoraPlanArribo": "2026-12-12T00:00",
+    "HoraPlanArribo": "2026-12-12T06:00",
     "ComentarioCopesa": "falta chofer Gallardo Matías y falta tractor CF 178 y se suman dos subcontratados",
     "Supervisor1": "BECERRA ALBERTO DANTE - SUPERVISOR",
     "Guinchero1": "QUIROZ MAURICIO",
@@ -8281,7 +8281,10 @@
     "Camion1": "AG392AE - IVECO Tractor c/hidro - CF110",
     "Camion2": "AF868YL - IVECO Tractor doble - CF105",
     "Camion3": "AH881KI - IVECO Tractor doble - CF139",
-    "Modified": "2026-12-11T15:33:14.785Z"
+    "Modified": "2026-12-11T22:01:20.498Z",
+    "ActaEntregaLocacion": false,
+    "HojaRutaAprobada": false,
+    "FinDTM": false
   },
   {
     "Equipo": "PAE 003",
