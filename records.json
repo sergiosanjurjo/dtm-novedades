@@ -8235,5 +8235,15 @@
     "Camion1": "AG982RQ - IVECO Tractor c/malacate - CF115",
     "Camion2": "AH610EQ - SCANIA Tractor doble - CF120",
     "Modified": "2026-12-11T00:28:04.370Z"
+  },
+  {
+    "Equipo": "PAE 003",
+    "Turno": "T 1",
+    "PozoOrigen": "PZ-1739",
+    "PozoDestino": "PZ-1733",
+    "Estado": "Orden1_Completa",
+    "HoraRequerida": "2026-12-12T00:00",
+    "Id": 144,
+    "Created": "2026-12-11T14:54:52.180Z"
   }
 ]
