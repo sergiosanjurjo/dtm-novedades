@@ -8302,5 +8302,15 @@
     "HoraRequerida": "2026-12-11T22:00",
     "Id": 146,
     "Created": "2026-12-11T15:35:00.400Z"
+  },
+  {
+    "Equipo": "PAE 007",
+    "Turno": "T 3",
+    "PozoOrigen": "PLF-1027",
+    "PozoDestino": "PLF-1029",
+    "Estado": "Orden1_Completa",
+    "HoraRequerida": "2026-12-12T10:00",
+    "Id": 147,
+    "Created": "2026-12-11T15:35:34.373Z"
   }
 ]
