@@ -8292,9 +8292,13 @@
     "PozoOrigen": "PZ-1739",
     "PozoDestino": "PZ-1733",
     "Estado": "Orden1_Completa",
-    "HoraRequerida": "2026-12-12T12:00",
+    "HoraRequerida": "2026-12-13T20:00",
     "Id": 145,
-    "Created": "2026-12-11T15:33:42.055Z"
+    "Created": "2026-12-11T15:33:42.055Z",
+    "ActaEntregaLocacion": false,
+    "HojaRutaAprobada": false,
+    "FinDTM": false,
+    "Modified": "2026-12-11T22:02:16.065Z"
   },
   {
     "Equipo": "PAE 007",
