@@ -8305,10 +8305,21 @@
     "Turno": "T 2",
     "PozoOrigen": "PLF-1027",
     "PozoDestino": "PLF-1029",
-    "Estado": "Orden1_Completa",
+    "Estado": "Orden2_Completa",
     "HoraRequerida": "2026-12-11T22:00",
     "Id": 146,
-    "Created": "2026-12-11T15:35:00.400Z"
+    "Created": "2026-12-11T15:35:00.400Z",
+    "HoraPlanArribo": "2026-12-11T20:00",
+    "ComentarioCopesa": "SUBCONTRATADO TPTE SCHILL MUÑOZ FACUNDO",
+    "Supervisor1": "MENGUEZ FRANCISCO ADRIANO - SUPERVISOR",
+    "Guinchero1": "SANZANA MANSILLA BORIS ENRIQUE",
+    "ChoferCargadora1": "QUINTERO LUIS",
+    "Gruero1": "REYES PEDRO ESTEBAN",
+    "Chofer1": "PHILLIPS GASTON ERNESTO - CARRETON",
+    "Chofer2": "CRETTON VICTOR JAVIER - CARRETON",
+    "Ayudante1": "BILBAO JOSE DOMINGO",
+    "Ayudante2": "DIAZ IAN ANDRES",
+    "Modified": "2026-12-12T10:52:22.436Z"
   },
   {
     "Equipo": "PAE 007",
