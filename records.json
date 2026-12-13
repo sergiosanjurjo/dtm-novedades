@@ -8305,7 +8305,7 @@
     "Turno": "T 2",
     "PozoOrigen": "PLF-1027",
     "PozoDestino": "PLF-1029",
-    "Estado": "Orden2_Completa",
+    "Estado": "Orden3_Completa",
     "HoraRequerida": "2026-12-11T22:00",
     "Id": 146,
     "Created": "2026-12-11T15:35:00.400Z",
@@ -8319,7 +8319,16 @@
     "Chofer2": "CRETTON VICTOR JAVIER - CARRETON",
     "Ayudante1": "BILBAO JOSE DOMINGO",
     "Ayudante2": "DIAZ IAN ANDRES",
-    "Modified": "2026-12-12T10:52:22.436Z"
+    "Modified": "2026-12-13T21:12:04.773Z",
+    "FechaHoraArribo": "2026-12-10T22:11",
+    "AsistSupervisor1": true,
+    "AsistGuinchero1": true,
+    "AsistChoferCargadora1": true,
+    "AsistGruero1": true,
+    "AsistChofer1": true,
+    "AsistChofer2": true,
+    "AsistAyudante1": true,
+    "AsistAyudante2": true
   },
   {
     "Equipo": "PAE 007",
