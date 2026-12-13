@@ -8351,8 +8351,12 @@
     "PozoOrigen": "PE-1220",
     "PozoDestino": "PE-1211(d)",
     "Estado": "Orden1_Completa",
-    "HoraRequerida": "2026-12-13T22:00",
+    "HoraRequerida": "2026-12-14T02:00",
     "Id": 149,
-    "Created": "2026-12-12T10:17:05.884Z"
+    "Created": "2026-12-12T10:17:05.884Z",
+    "ActaEntregaLocacion": false,
+    "HojaRutaAprobada": false,
+    "FinDTM": false,
+    "Modified": "2026-12-13T21:07:58.907Z"
   }
 ]
