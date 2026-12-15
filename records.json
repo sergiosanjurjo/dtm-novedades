@@ -8395,13 +8395,26 @@
     "Turno": "T 2",
     "PozoOrigen": "PE-1220",
     "PozoDestino": "PE-1211(d)",
-    "Estado": "Orden1_Completa",
+    "Estado": "Orden2_Completa",
     "HoraRequerida": "2026-12-14T20:00",
     "Id": 150,
     "Created": "2026-12-13T21:22:41.522Z",
     "ActaEntregaLocacion": false,
     "HojaRutaAprobada": false,
     "FinDTM": false,
-    "Modified": "2026-12-15T00:25:23.531Z"
+    "Modified": "2026-12-15T03:16:25.635Z",
+    "HoraPlanArribo": "2026-12-15T12:30",
+    "ComentarioCopesa": "SUBCONTRATADOS\nEMIR PERUZZITI \tTPTE TRANSHAX\nFURAITI LUIS\tTPTE ARTEGA\nRODRIGUEZ IVAN\tTPTE SCHILL W\nAXEL OJEDA\tTPTE AXEL\n",
+    "Supervisor1": "BECERRA ALBERTO DANTE - SUPERVISOR",
+    "Guinchero1": "SANZANA MANSILLA BORIS ENRIQUE",
+    "Guinchero2": "LEON ALFONZO",
+    "ChoferCargadora1": "REVILLA LUIS SANTIAGO",
+    "Gruero1": "SUELDO JUAN ADRIAN",
+    "Chofer1": "DEL RIO LUIS ALBERTO - CARRETON",
+    "Chofer2": "HERNANDEZ PATRICIO ALEJANDRO - CARRETON",
+    "Chofer3": "LEGUIPAN BRUNO ALEJANDRO - CARRETON",
+    "Chofer4": "REYES FEDERICO - SEMI",
+    "Ayudante1": "MAHIA JONATHAN NAHUEL",
+    "Ayudante2": "TUREO ALEX SEBASTIAN"
   }
 ]
