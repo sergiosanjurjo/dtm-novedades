@@ -8409,14 +8409,14 @@
     "Turno": "T 2",
     "PozoOrigen": "PE-1220",
     "PozoDestino": "PE-1211(d)",
-    "Estado": "Orden4_Completa",
+    "Estado": "Completo",
     "HoraRequerida": "2026-12-14T20:00",
     "Id": 150,
     "Created": "2026-12-13T21:22:41.522Z",
     "ActaEntregaLocacion": false,
     "HojaRutaAprobada": false,
     "FinDTM": false,
-    "Modified": "2026-12-15T13:18:11.179Z",
+    "Modified": "2026-12-15T13:19:04.006Z",
     "HoraPlanArribo": "2026-12-15T12:30",
     "ComentarioCopesa": "SUBCONTRATADOS\nEMIR PERUZZITI \tTPTE TRANSHAX\nFURAITI LUIS\tTPTE ARTEGA\nRODRIGUEZ IVAN\tTPTE SCHILL W\nAXEL OJEDA\tTPTE AXEL\n",
     "Supervisor1": "BECERRA ALBERTO DANTE - SUPERVISOR",
@@ -8441,6 +8441,7 @@
     "AsistChofer3": true,
     "AsistChofer4": true,
     "AsistAyudante1": true,
-    "AsistAyudante2": true
+    "AsistAyudante2": true,
+    "ComentarioNPT": ""
   }
 ]
