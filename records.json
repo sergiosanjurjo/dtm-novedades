@@ -8550,9 +8550,23 @@
     "Turno": "T 4",
     "PozoOrigen": "PE-1220",
     "PozoDestino": "PE-1211",
-    "Estado": "Orden1_Completa",
+    "Estado": "Orden2_Completa",
     "HoraRequerida": "2026-12-15T16:00",
     "Id": 153,
-    "Created": "2026-12-15T13:26:38.615Z"
+    "Created": "2026-12-15T13:26:38.615Z",
+    "HoraPlanArribo": "2026-12-16T08:00",
+    "Supervisor1": "MARTINEZ OSCAR - SUPERVISOR",
+    "Guinchero1": "MARTINEZ MAURICIO",
+    "Guinchero2": "QUIROZ MAURICIO",
+    "ChoferCargadora1": "NAIN MARIO DAVID",
+    "Gruero1": "CASTRO MARTIN ANTONIO",
+    "Chofer1": "CABEZAS VICTOR OSCAR - CARRETON",
+    "Chofer2": "GONZALEZ WALTER DANIEL - CARRETON",
+    "Chofer3": "CASMUZ CARLOS ANTONIO MARTIN - SEMI",
+    "Chofer4": "SOTO JUAN MANUEL - SEMI",
+    "Chofer5": "PAREDES ERNESTO ALEJANDRO - CARRETON",
+    "Ayudante1": "BARRIOS MAXIMO BENJAMIN",
+    "Ayudante2": "QUEDIMAN DIEGO SEBASTIAN",
+    "Modified": "2026-12-16T01:08:15.377Z"
   }
 ]
