@@ -8389,10 +8389,21 @@
     "Turno": "T 3",
     "PozoOrigen": "PLF-1027",
     "PozoDestino": "PLF-1029",
-    "Estado": "Orden1_Completa",
+    "Estado": "Orden2_Completa",
     "HoraRequerida": "2026-12-12T10:00",
     "Id": 147,
-    "Created": "2026-12-11T15:35:34.373Z"
+    "Created": "2026-12-11T15:35:34.373Z",
+    "HoraPlanArribo": "2026-12-12T10:00",
+    "Supervisor1": "MARTINEZ OSCAR - SUPERVISOR",
+    "Guinchero1": "LEON ALFONZO",
+    "ChoferCargadora1": "HERNANDEZ ESTEBAN FERNANDO",
+    "Chofer1": "BARRIA ANDRES ROMAN - CARRETON",
+    "Chofer2": "DEL RIO LUIS ALBERTO - CARRETON",
+    "Chofer3": "REYES FEDERICO - SEMI",
+    "Chofer4": "HERNANDEZ PATRICIO ALEJANDRO - CARRETON",
+    "Ayudante1": "MAHIA JONATHAN NAHUEL",
+    "Ayudante2": "MARTINEZ RODRIGO",
+    "Modified": "2026-12-16T01:11:16.526Z"
   },
   {
     "Equipo": "PAE 003",
