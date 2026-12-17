@@ -8268,7 +8268,7 @@
     "Turno": "T 1",
     "PozoOrigen": "PZ-1739",
     "PozoDestino": "PZ-1733",
-    "Estado": "Orden4_Completa",
+    "Estado": "Completo",
     "HoraRequerida": "2026-12-14T00:00",
     "Id": 144,
     "Created": "2026-12-11T14:54:52.180Z",
@@ -8288,7 +8288,7 @@
     "Camion1": "AG392AE - IVECO Tractor c/hidro - CF110",
     "Camion2": "AF868YL - IVECO Tractor doble - CF105",
     "Camion3": "AH881KI - IVECO Tractor doble - CF139",
-    "Modified": "2026-12-17T20:08:57.465Z",
+    "Modified": "2026-12-17T20:10:36.696Z",
     "ActaEntregaLocacion": true,
     "HojaRutaAprobada": true,
     "FinDTM": false,
@@ -8307,7 +8307,8 @@
     "AsistGrua1": true,
     "AsistCamion1": true,
     "AsistCamion2": true,
-    "AsistCamion3": true
+    "AsistCamion3": true,
+    "ComentarioNPT": ""
   },
   {
     "Equipo": "PAE 003",
