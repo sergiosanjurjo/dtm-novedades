@@ -8605,7 +8605,7 @@
     "Turno": "T 4",
     "PozoOrigen": "PE-1220",
     "PozoDestino": "PE-1211",
-    "Estado": "Orden4_Completa",
+    "Estado": "Completo",
     "HoraRequerida": "2026-12-15T16:00",
     "Id": 153,
     "Created": "2026-12-15T13:26:38.615Z",
@@ -8622,7 +8622,7 @@
     "Chofer5": "PAREDES ERNESTO ALEJANDRO - CARRETON",
     "Ayudante1": "BARRIOS MAXIMO BENJAMIN",
     "Ayudante2": "QUEDIMAN DIEGO SEBASTIAN",
-    "Modified": "2026-12-17T20:09:13.029Z",
+    "Modified": "2026-12-17T20:09:58.209Z",
     "FechaHoraArribo": "2026-12-16T00:02",
     "AsistSupervisor1": true,
     "AsistGuinchero1": true,
@@ -8635,7 +8635,9 @@
     "AsistChofer4": true,
     "AsistChofer5": true,
     "AsistAyudante1": true,
-    "AsistAyudante2": true
+    "AsistAyudante2": true,
+    "ComentarioNPT": "",
+    "FinDTM": false
   },
   {
     "Equipo": "PAE 006",
