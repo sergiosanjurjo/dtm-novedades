@@ -8571,7 +8571,7 @@
     "Turno": "T 3",
     "PozoOrigen": "PE-1220",
     "PozoDestino": "PE-1211",
-    "Estado": "Orden4_Completa",
+    "Estado": "Completo",
     "HoraRequerida": "2026-12-15T00:00",
     "Id": 152,
     "Created": "2026-12-15T13:23:46.306Z",
@@ -8587,7 +8587,7 @@
     "Chofer2": "LEGUIPAN BRUNO ALEJANDRO - CARRETON",
     "Chofer3": "REYES FEDERICO - SEMI",
     "Ayudante1": "REY FRANCISCO",
-    "Modified": "2026-12-17T20:09:20.581Z",
+    "Modified": "2026-12-17T20:10:04.496Z",
     "FechaHoraArribo": "2026-12-16T17:02",
     "AsistSupervisor1": true,
     "AsistSupervisor2": true,
@@ -8598,7 +8598,9 @@
     "AsistChofer1": true,
     "AsistChofer2": true,
     "AsistChofer3": true,
-    "AsistAyudante1": true
+    "AsistAyudante1": true,
+    "ComentarioNPT": "",
+    "FinDTM": false
   },
   {
     "Equipo": "PAE 002",
