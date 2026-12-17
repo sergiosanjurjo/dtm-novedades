@@ -8535,7 +8535,7 @@
     "Turno": "T 3",
     "PozoOrigen": "PE-1220",
     "PozoDestino": "PE--1211",
-    "Estado": "Orden4_Completa",
+    "Estado": "Completo",
     "HoraRequerida": "2026-12-15T04:30",
     "Id": 151,
     "Created": "2026-12-15T13:20:43.150Z",
@@ -8552,7 +8552,7 @@
     "Chofer3": "MUÑOZ JAVIER ALEJANDRO - CARRETON",
     "Ayudante1": "QUEDIMAN DIEGO SEBASTIAN",
     "Ayudante2": "BILBAO JOSE DOMINGO",
-    "Modified": "2026-12-17T20:09:28.285Z",
+    "Modified": "2026-12-17T20:10:11.683Z",
     "FechaHoraArribo": "2026-12-14T17:01",
     "AsistSupervisor1": true,
     "AsistSupervisor2": true,
@@ -8564,7 +8564,9 @@
     "AsistChofer2": true,
     "AsistChofer3": true,
     "AsistAyudante1": true,
-    "AsistAyudante2": true
+    "AsistAyudante2": true,
+    "ComentarioNPT": "",
+    "FinDTM": false
   },
   {
     "Equipo": "PAE 002",
