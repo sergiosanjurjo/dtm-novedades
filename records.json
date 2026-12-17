@@ -8585,7 +8585,7 @@
     "Turno": "T 1",
     "PozoOrigen": "PLF-1026",
     "PozoDestino": "PLF-1034",
-    "Estado": "Orden4_Completa",
+    "Estado": "Completo",
     "HoraRequerida": "2026-12-16T08:00",
     "Id": 154,
     "Created": "2026-12-16T20:01:32.465Z",
@@ -8603,7 +8603,7 @@
     "Chofer3": "MUÑOZ DIEGO ADRIAN - CARRETON",
     "Ayudante1": "DIAZ IAN ANDRES",
     "Ayudante2": "BILBAO JOSE DOMINGO",
-    "Modified": "2026-12-17T11:00:48.526Z",
+    "Modified": "2026-12-17T11:01:18.287Z",
     "FechaHoraArribo": "2026-12-16T08:00",
     "KmHojaRuta": 0.9,
     "ActaEntregaLocacion": true,
@@ -8619,7 +8619,9 @@
     "AsistChofer2": true,
     "AsistChofer3": true,
     "AsistAyudante1": true,
-    "AsistAyudante2": true
+    "AsistAyudante2": true,
+    "ComentarioNPT": "8h espera locacion",
+    "FinDTM": false
   },
   {
     "Equipo": "PAE 007",
