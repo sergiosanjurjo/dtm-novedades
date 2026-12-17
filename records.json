@@ -8610,9 +8610,25 @@
     "Turno": "T 1",
     "PozoOrigen": "PLF-1029",
     "PozoDestino": "PPLF-1024",
-    "Estado": "Orden1_Completa",
+    "Estado": "Orden2_Completa",
     "HoraRequerida": "2026-12-17T10:00",
     "Id": 155,
-    "Created": "2026-12-16T20:02:30.449Z"
+    "Created": "2026-12-16T20:02:30.449Z",
+    "HoraPlanArribo": "2026-12-17T10:00",
+    "ComentarioCopesa": "FALTA CHOFER GALLARDO MATIAS COPESA",
+    "Supervisor1": "CARRIZO HECTOR ALEJANDRO - SUPERVISOR",
+    "Supervisor2": "MARTINEZ OSCAR - SUPERVISOR",
+    "Guinchero1": "QUIROZ MAURICIO",
+    "Guinchero2": "MARTINEZ MAURICIO",
+    "ChoferCargadora1": "NAIN MARIO DAVID",
+    "Gruero1": "CASTRO MARTIN ANTONIO",
+    "Chofer1": "CABEZAS VICTOR OSCAR - CARRETON",
+    "Chofer2": "GONZALEZ WALTER DANIEL - CARRETON",
+    "Chofer3": "SOTO JUAN MANUEL - SEMI",
+    "Chofer4": "PAREDES ERNESTO ALEJANDRO - CARRETON",
+    "Chofer5": "FERNANDEZ ISMAEL WALTER EFRAIN - CARRETON",
+    "Ayudante1": "CHICUY BRUNO GERARDO",
+    "Ayudante2": "TORRES LUCIANO",
+    "Modified": "2026-12-17T04:30:09.012Z"
   }
 ]
