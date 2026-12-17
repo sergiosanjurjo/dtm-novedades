@@ -8630,5 +8630,15 @@
     "Ayudante1": "CHICUY BRUNO GERARDO",
     "Ayudante2": "TORRES LUCIANO",
     "Modified": "2026-12-17T04:30:09.012Z"
+  },
+  {
+    "Equipo": "PAE 006",
+    "Turno": "T 3",
+    "PozoOrigen": "PLF-1026",
+    "PozoDestino": "PLF-1032",
+    "Estado": "Orden1_Completa",
+    "HoraRequerida": "2026-12-17T08:00",
+    "Id": 156,
+    "Created": "2026-12-17T10:27:09.866Z"
   }
 ]
