@@ -8389,7 +8389,7 @@
     "Turno": "T 3",
     "PozoOrigen": "PLF-1027",
     "PozoDestino": "PLF-1029",
-    "Estado": "Orden2_Completa",
+    "Estado": "Orden3_Completa",
     "HoraRequerida": "2026-12-12T10:00",
     "Id": 147,
     "Created": "2026-12-11T15:35:34.373Z",
@@ -8403,7 +8403,17 @@
     "Chofer4": "HERNANDEZ PATRICIO ALEJANDRO - CARRETON",
     "Ayudante1": "MAHIA JONATHAN NAHUEL",
     "Ayudante2": "MARTINEZ RODRIGO",
-    "Modified": "2026-12-16T01:11:16.526Z"
+    "Modified": "2026-12-17T20:05:01.632Z",
+    "FechaHoraArribo": "2026-12-16T17:04",
+    "AsistSupervisor1": true,
+    "AsistGuinchero1": true,
+    "AsistChoferCargadora1": true,
+    "AsistChofer1": true,
+    "AsistChofer2": true,
+    "AsistChofer3": true,
+    "AsistChofer4": true,
+    "AsistAyudante1": true,
+    "AsistAyudante2": true
   },
   {
     "Equipo": "PAE 003",
