@@ -8861,7 +8861,7 @@
     "Turno": "T 1",
     "PozoOrigen": "PZ-1733",
     "PozoDestino": "PZ-1273d",
-    "Estado": "Orden3_Completa",
+    "Estado": "Orden4_Completa",
     "HoraRequerida": "2026-12-19T12:00",
     "Id": 160,
     "Created": "2026-12-19T14:38:50.404Z",
@@ -8896,7 +8896,7 @@
     "Camion5": "AH610EQ - SCANIA Tractor doble - CF120",
     "Camion6": "AH881KI - IVECO Tractor doble - CF139",
     "Camion7": "AG982RQ - IVECO Tractor c/malacate - CF115",
-    "Modified": "2026-12-19T20:18:58.632Z",
+    "Modified": "2026-12-19T20:20:08.175Z",
     "FechaHoraArribo": "2026-12-19T14:14",
     "KmHojaRuta": 12,
     "ActaEntregaLocacion": true,
@@ -8929,6 +8929,12 @@
     "AsistCamion4": true,
     "AsistCamion5": true,
     "AsistCamion6": true,
-    "AsistCamion7": true
+    "AsistCamion7": true,
+    "FechaHoraEvacuacion": "2026-12-19T17:19",
+    "Reprogramacion": "2",
+    "FechaHoraCarritoBOP": "2026-12-19T10:19",
+    "FechaHoraBajadaMastil": "2026-12-19T18:00",
+    "FechaHoraFinVactor": "2026-12-19T18:19",
+    "FechaHoraPlugDown": "2026-12-19T07:00"
   }
 ]
