@@ -8697,7 +8697,7 @@
     "Turno": "T 1",
     "PozoOrigen": "PLF-1029",
     "PozoDestino": "PPLF-1024",
-    "Estado": "Orden4_Completa",
+    "Estado": "Completo",
     "HoraRequerida": "2026-12-17T10:00",
     "Id": 155,
     "Created": "2026-12-16T20:02:30.449Z",
@@ -8716,7 +8716,7 @@
     "Chofer5": "FERNANDEZ ISMAEL WALTER EFRAIN - CARRETON",
     "Ayudante1": "CHICUY BRUNO GERARDO",
     "Ayudante2": "TORRES LUCIANO",
-    "Modified": "2026-12-19T14:32:43.858Z",
+    "Modified": "2026-12-19T14:33:59.089Z",
     "FechaHoraArribo": "2026-12-17T12:05",
     "KmHojaRuta": 2.6,
     "ActaEntregaLocacion": true,
@@ -8734,7 +8734,9 @@
     "AsistChofer5": true,
     "AsistAyudante1": true,
     "AsistAyudante2": true,
-    "FechaHoraEvacuacion": "2026-12-17T11:32"
+    "FechaHoraEvacuacion": "2026-12-17T11:32",
+    "ComentarioNPT": "",
+    "FinDTM": false
   },
   {
     "Equipo": "PAE 006",
