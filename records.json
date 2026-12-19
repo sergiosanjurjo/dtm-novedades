@@ -8743,7 +8743,7 @@
     "Turno": "T 3",
     "PozoOrigen": "PLF-1026",
     "PozoDestino": "PLF-1032",
-    "Estado": "Orden4_Completa",
+    "Estado": "Completo",
     "HoraRequerida": "2026-12-17T08:00",
     "Id": 156,
     "Created": "2026-12-17T10:27:09.866Z",
@@ -8765,7 +8765,7 @@
     "Camion2": "AH881KI - IVECO Tractor doble - CF139",
     "Camion3": "AF868YL - IVECO Tractor doble - CF105",
     "Camion4": "AG982RQ - IVECO Tractor c/malacate - CF115",
-    "Modified": "2026-12-19T14:42:30.411Z",
+    "Modified": "2026-12-19T20:20:43.729Z",
     "FechaHoraArribo": "2026-12-18T21:30",
     "AsistSupervisor1": true,
     "AsistGuinchero1": true,
@@ -8782,7 +8782,10 @@
     "AsistCamion1": true,
     "AsistCamion2": true,
     "AsistCamion3": true,
-    "AsistCamion4": true
+    "AsistCamion4": true,
+    "ComentarioNPT": "",
+    "FinDTM": true,
+    "FechaHoraRetiroFlota": "2026-12-17T17:20"
   },
   {
     "Equipo": "PAE 006",
