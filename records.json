@@ -8802,7 +8802,7 @@
     "Turno": "T 2",
     "PozoOrigen": "PLF-1029",
     "PozoDestino": "PLF-1024",
-    "Estado": "Orden4_Completa",
+    "Estado": "Completo",
     "HoraRequerida": "2026-12-18T00:00",
     "Id": 158,
     "Created": "2026-12-17T20:08:29.010Z",
@@ -8827,7 +8827,7 @@
     "Camion2": "AG807DH - VOLKSWAGEN Tractor doble - CF113",
     "Camion3": "AH541EV - SCANIA Tractor doble - CF118",
     "Camion4": "AF516RO - IVECO Tractor doble - CF96",
-    "Modified": "2026-12-19T14:42:22.865Z",
+    "Modified": "2026-12-19T20:21:06.214Z",
     "FechaHoraArribo": "2026-12-17T21:30",
     "AsistSupervisor1": true,
     "AsistGuinchero1": true,
@@ -8847,7 +8847,10 @@
     "AsistCamion1": true,
     "AsistCamion2": true,
     "AsistCamion3": true,
-    "AsistCamion4": true
+    "AsistCamion4": true,
+    "ComentarioNPT": "",
+    "FinDTM": true,
+    "FechaHoraRetiroFlota": "2026-12-18T18:20"
   },
   {
     "Equipo": "PAE 003",
