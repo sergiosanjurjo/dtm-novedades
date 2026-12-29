@@ -9654,5 +9654,15 @@
     "Camion3": "AG218BZ - IVECO Tractor simple - CF108",
     "Camion4": "AG392AE - IVECO Tractor c/hidro - CF110",
     "Modified": "2026-12-28T18:28:50.238Z"
+  },
+  {
+    "Equipo": "PAE 003",
+    "Turno": "T 1",
+    "PozoOrigen": "PZ-1273(d)",
+    "PozoDestino": "PZ-1274(D)",
+    "Estado": "Orden1_Completa",
+    "HoraRequerida": "2026-12-30T00:00",
+    "Id": 173,
+    "Created": "2026-12-29T14:28:40.914Z"
   }
 ]
