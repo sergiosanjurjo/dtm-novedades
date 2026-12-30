@@ -9883,9 +9883,22 @@
     "Turno": "T 2",
     "PozoOrigen": "PLF-1021",
     "PozoDestino": "PRCh-1078",
-    "Estado": "Orden1_Completa",
+    "Estado": "Orden2_Completa",
     "HoraRequerida": "2026-12-30T18:01",
     "Id": 178,
-    "Created": "2026-12-30T12:02:04.310Z"
+    "Created": "2026-12-30T12:02:04.310Z",
+    "HoraPlanArribo": "2026-12-30T18:00",
+    "ComentarioCopesa": "Camiones CF 171, CF 116 , Chofer Zabkoba Marcos , 4 carretones contratados",
+    "Supervisor1": "MENGUEZ FRANCISCO ADRIANO - SUPERVISOR",
+    "Guinchero1": "MARTINEZ MAURICIO",
+    "ChoferCargadora1": "HERNANDEZ ESTEBAN FERNANDO",
+    "Chofer1": "MASLOVSKI FEDERICO ABEL - CARRETON",
+    "Chofer2": "FERNANDEZ ISMAEL WALTER EFRAIN - CARRETON",
+    "Ayudante1": "REALES MAXIMILIANO ANDRES",
+    "Ayudante2": "LOBOS LUIS",
+    "Guinche1": "AIM619 - KENWORTH - CF126",
+    "Cargadora1": "LSH0863HVSB301664 - CARG-CV76 Cargadora - CV76",
+    "Camion1": "AG982RQ - IVECO Tractor c/malacate - CF115",
+    "Modified": "2026-12-30T20:31:23.477Z"
   }
 ]
