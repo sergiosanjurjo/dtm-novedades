@@ -9501,7 +9501,7 @@
     "Turno": "T 1",
     "PozoOrigen": "PE-1211(d)",
     "PozoDestino": "PE-987(d)",
-    "Estado": "Orden4_Completa",
+    "Estado": "Completo",
     "HoraRequerida": "2026-12-27T12:00",
     "Id": 170,
     "Created": "2026-12-26T23:55:07.790Z",
@@ -9531,7 +9531,7 @@
     "Camion2": "AH881KI - IVECO Tractor doble - CF139",
     "Camion3": "AH881KJ - IVECO Tractor doble - CF140",
     "Camion4": "AG218BZ - IVECO Tractor simple - CF108",
-    "Modified": "2026-12-27T20:10:24.475Z",
+    "Modified": "2026-12-30T19:11:01.726Z",
     "FechaHoraArribo": "2026-12-27T14:00",
     "KmHojaRuta": 6.1,
     "ActaEntregaLocacion": true,
@@ -9560,7 +9560,9 @@
     "AsistCamion2": true,
     "AsistCamion3": true,
     "AsistCamion4": true,
-    "FechaHoraPlugDown": "2026-12-27T09:15"
+    "FechaHoraPlugDown": "2026-12-27T09:15",
+    "ComentarioNPT": "",
+    "FinDTM": false
   },
   {
     "Equipo": "PAE 002",
