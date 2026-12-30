@@ -9735,5 +9735,15 @@
     "Cargadora1": "LSH0863HVSB301664 - CARG-CV76 Cargadora - CV76",
     "Camion1": "AG982RQ - IVECO Tractor c/malacate - CF115",
     "Modified": "2026-12-30T03:04:21.072Z"
+  },
+  {
+    "Equipo": "PAE 003",
+    "Turno": "T 2",
+    "PozoOrigen": "PZ-1273(d)",
+    "PozoDestino": "PZ-1274(d)",
+    "Estado": "Orden1_Completa",
+    "HoraRequerida": "2026-12-30T12:00",
+    "Id": 176,
+    "Created": "2026-12-30T12:00:35.187Z"
   }
 ]
