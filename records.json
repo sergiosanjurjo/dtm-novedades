@@ -9718,9 +9718,22 @@
     "Turno": "T 1",
     "PozoOrigen": "PLF-1021",
     "PozoDestino": "PRCh-1078",
-    "Estado": "Orden1_Completa",
+    "Estado": "Orden2_Completa",
     "HoraRequerida": "2026-12-30T00:00",
     "Id": 175,
-    "Created": "2026-12-29T16:52:14.323Z"
+    "Created": "2026-12-29T16:52:14.323Z",
+    "HoraPlanArribo": "2026-12-30T06:00",
+    "ComentarioCopesa": "Camion CF 116, CF 171, CARRETONES CONTRATADOS 4 \n",
+    "Supervisor1": "ALBANESI NICOLAS - SUPERVISOR",
+    "Guinchero1": "PACILLI FABIO DAMIAN",
+    "ChoferCargadora1": "LOPEZ LEANDRO EMANUEL",
+    "Chofer1": "PHILLIPS GASTON ERNESTO - CARRETON",
+    "Chofer2": "DEL RIO LUIS ALBERTO - CARRETON",
+    "Ayudante1": "REY FRANCISCO",
+    "Ayudante2": "BARROS MATIAS EMMANUEL",
+    "Guinche1": "AIM619 - KENWORTH - CF126",
+    "Cargadora1": "LSH0863HVSB301664 - CARG-CV76 Cargadora - CV76",
+    "Camion1": "AG982RQ - IVECO Tractor c/malacate - CF115",
+    "Modified": "2026-12-30T03:04:21.072Z"
   }
 ]
