@@ -9873,7 +9873,7 @@
     "Turno": "T 2",
     "PozoOrigen": "PLF-999(d)",
     "PozoDestino": "PLF-1020",
-    "Estado": "Orden4_Completa",
+    "Estado": "Completo",
     "HoraRequerida": "2026-12-30T10:01",
     "Id": 177,
     "Created": "2026-12-30T12:01:14.287Z",
@@ -9895,7 +9895,7 @@
     "Camion1": "AG807DH - VOLKSWAGEN Tractor doble - CF113",
     "Camion2": "AF868YL - IVECO Tractor doble - CF105",
     "Camion3": "AF516RO - IVECO Tractor doble - CF96",
-    "Modified": "2026-12-31T12:46:59.019Z",
+    "Modified": "2026-12-31T12:48:51.212Z",
     "FechaHoraArribo": "2026-12-30T10:00",
     "AsistSupervisor1": true,
     "AsistGuinchero1": true,
@@ -9913,7 +9913,10 @@
     "AsistCamion1": true,
     "AsistCamion2": true,
     "AsistCamion3": true,
-    "FechaHoraPlugDown": "2026-12-29T16:00"
+    "FechaHoraPlugDown": "2026-12-29T16:00",
+    "ComentarioNPT": "3hs espera vactor\n4hs espera acondicionamiento de locacion",
+    "FinDTM": true,
+    "FechaHoraRetiroFlota": "2026-12-30T20:01"
   },
   {
     "Equipo": "PAE 006",
